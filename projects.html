@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects — Ace Portfolio</title>
-  <meta name="description" content="Projects by Ace including BantayGawa, Void Linux & Niri configuration, networking labs, and upcoming placeholders." />
+  <meta name="description" content="Projects by Ace including BantayGawa, Void Linux & Niri configuration, Rust experiments, networking labs, and upcoming placeholders." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
@@ -22,27 +22,21 @@
 
       <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html" class="active">Projects</a></li>
-          <li><a href="setup.html">Lab &amp; Setup</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html">home</a></li>
+          <li><a href="about.html">about</a></li>
+          <li><a href="projects.html" class="active">projects</a></li>
+          <li><a href="setup.html">lab &amp; setup</a></li>
+          <li><a href="contact.html">contact</a></li>
         </ul>
       </nav>
 
-      <div class="nav-actions">
-        <button id="petal-toggle" class="petal-toggle" type="button" aria-pressed="true">
-          <span class="petal-dot" aria-hidden="true"></span>
-          <span class="petal-label">Petals: On</span>
-        </button>
-        <button class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
-      </div>
+      <button class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
     </div>
   </header>
 
@@ -52,7 +46,7 @@
         <span class="section-eyebrow">Showcase &amp; Sandbox</span>
         <h1>Projects &amp; Experiments</h1>
         <p class="section-subtitle">
-          Real builds alongside styled placeholder slots ready to be swapped in as new projects ship.
+          Real builds alongside styled placeholder slots ready to be swapped in as new Rust, Linux, or mobile projects ship.
         </p>
       </div>
     </section>
@@ -99,13 +93,13 @@
             <div class="card-body">
               <h2 class="card-title">Void Linux &amp; Niri Dotfiles</h2>
               <p class="card-desc">
-                My personal Wayland desktop environment on Void Linux using the Niri scrollable-tiling compositor — tuned for keyboard flow, clean aesthetics, and zero bloat.
+                My personal Wayland desktop environment on Void Linux using the Niri scrollable-tiling compositor — tuned for keyboard flow, clean aesthetics, and open-source tooling.
               </p>
               <div class="tag-list">
                 <span class="tag sage">Void Linux</span>
                 <span class="tag sakura">Niri</span>
                 <span class="tag">Wayland</span>
-                <span class="tag">Shell</span>
+                <span class="tag">FOSS</span>
               </div>
               <div class="card-footer">
                 <span class="mono text-muted" style="font-size: 0.78rem;">Status: Continuously Tweaked</span>
@@ -136,20 +130,20 @@
             </div>
           </article>
 
-          <article class="card project-card reveal" data-category="upcoming mobile">
+          <article class="card project-card reveal" data-category="upcoming linux">
             <div class="card-media">
-              <img src="assets/images/hero-sakura.jpg" alt="Upcoming project placeholder artwork" />
+              <img src="assets/images/hero-sakura.jpg" alt="Upcoming Rust and open-source project placeholder artwork" />
               <span class="card-status placeholder">Placeholder Slot 01</span>
             </div>
             <div class="card-body">
-              <h2 class="card-title">Next Build — Coming Soon</h2>
+              <h2 class="card-title">Next Build — Rust / FOSS CLI</h2>
               <p class="card-desc">
-                Reserved showcase card for an upcoming web, Android, or CLI tool. Swap the title, description, tags, and repository link here whenever the next project is ready.
+                Reserved showcase card for an upcoming Rust CLI tool, open-source utility, or Android experiment. Swap the title, description, and repo link here when ready.
               </p>
               <div class="tag-list">
-                <span class="tag sakura">WIP</span>
-                <span class="tag sage">Experiment</span>
-                <span class="tag">2027</span>
+                <span class="tag sakura">Rust</span>
+                <span class="tag sage">Open Source</span>
+                <span class="tag">WIP</span>
               </div>
               <div class="card-footer">
                 <span class="mono text-muted" style="font-size: 0.78rem;">Ready to Customize</span>
@@ -164,15 +158,15 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="mono text-muted" style="font-size: 0.84rem;">
-        <span class="text-sakura">桜</span> Ace · Built with curiosity, charcoal &amp; sage.
+      <div class="mono text-muted" style="font-size: 0.82rem;">
+        <span class="text-sakura">桜</span> Ace · Charcoal, sage &amp; open source.
       </div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="setup.html">Lab &amp; Setup</a>
-        <a href="contact.html">Contact</a>
+        <a href="index.html">home</a>
+        <a href="about.html">about</a>
+        <a href="projects.html">projects</a>
+        <a href="setup.html">lab &amp; setup</a>
+        <a href="contact.html">contact</a>
       </div>
     </div>
   </footer>
