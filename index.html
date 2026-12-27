@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ace — Developer &amp; IT Student Portfolio</title>
+  <meta name="description" content="Portfolio of Ace — aspiring IT professional, Linux enthusiast, and Flutter/Android developer exploring systems, networking, and creative tech." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <canvas id="sakura-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">桜</span>
+        <span>ace<span class="text-sakura">.</span>dev</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="setup.html">Lab &amp; Setup</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="petal-toggle" class="petal-toggle" type="button" aria-pressed="true" title="Toggle sakura petals">
+          <span class="petal-dot" aria-hidden="true"></span>
+          <span class="petal-label">Petals: On</span>
+        </button>
+        <button class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Void Linux · Niri · Flutter · Networking
+          </span>
+
+          <h1 class="hero-title">
+            Building, breaking &amp; <span class="accent">understanding</span> how tech works.
+          </h1>
+
+          <p class="hero-lead">
+            Hey, I'm <strong>Ace</strong> — an IT student and aspiring developer who enjoys digging beneath the surface. From configuring Wayland compositors on Void Linux to building community-focused mobile apps like <em>BantayGawa</em>, I treat technology as a craft for curiosity and problem-solving.
+          </p>
+
+          <blockquote class="quote-box">
+            "I believe the best way to learn technology is to experiment with it, break things, understand why they broke, and build something better."
+          </blockquote>
+
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">Explore Projects</a>
+            <a href="about.html" class="btn btn-secondary">Read My Story</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <img src="assets/images/hero-sakura.jpg" alt="Nocturnal sakura branch over a charcoal and sage geometric grid" />
+          <div class="hero-visual-caption">
+            <span class="text-sage">~/workspace/my-portfolio</span>
+            <span class="text-sakura">status: learning &amp; building</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">What Drives Me</span>
+            <h2 class="section-title">Curiosity over shortcuts.</h2>
+          </div>
+          <a href="about.html" class="btn-ghost">More about my approach →</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon sakura">01</div>
+            <h3>Systems &amp; Linux Craft</h3>
+            <p class="text-muted">
+              Running Void Linux and customizing Niri on Wayland taught me to read docs, debug configs, and appreciate minimal, intentional systems.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon">02</div>
+            <h3>Practical Software</h3>
+            <p class="text-muted">
+              Focused on real-world utility — like BantayGawa, combining Flutter, Android, GPS, and databases to support community operations.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon sakura">03</div>
+            <h3>Rhythm &amp; Aesthetics</h3>
+            <p class="text-muted">
+              Outside the terminal: drumming, music, gaming, and desktop ricing. Good software should feel as cohesive as a well-played groove.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Selected &amp; Upcoming Work</span>
+            <h2 class="section-title">Recent Projects</h2>
+            <p class="section-subtitle">
+              A mix of hands-on coursework, capstone work, and open slots ready for upcoming builds.
+            </p>
+          </div>
+          <a href="projects.html" class="btn btn-secondary">View All Projects</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="card-media">
+              <img src="assets/images/project-bantaygawa.jpg" alt="BantayGawa mobile GPS community operations app showcase" />
+              <span class="card-status">Capstone</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">BantayGawa</h3>
+              <p class="card-desc">
+                Capstone project exploring how mobile apps, GPS tracking, and structured databases can streamline community-level operations.
+              </p>
+              <div class="tag-list">
+                <span class="tag sakura">Flutter</span>
+                <span class="tag sage">Android</span>
+                <span class="tag">GPS &amp; DB</span>
+              </div>
+              <div class="card-footer">
+                <span class="mono text-muted" style="font-size: 0.78rem;">Mobile / Community</span>
+                <a href="projects.html" class="btn-ghost">Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-media">
+              <img src="assets/images/project-linux-niri.jpg" alt="Void Linux and Niri Wayland aesthetic desktop setup" />
+              <span class="card-status">Dotfiles</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Void Linux &amp; Niri Rice</h3>
+              <p class="card-desc">
+                Custom Wayland workflow built around Niri scrollable-tiling, tailored keybindings, and a nocturnal charcoal-and-sage aesthetic.
+              </p>
+              <div class="tag-list">
+                <span class="tag sage">Void Linux</span>
+                <span class="tag sakura">Niri</span>
+                <span class="tag">Wayland</span>
+              </div>
+              <div class="card-footer">
+                <span class="mono text-muted" style="font-size: 0.78rem;">OS / Customization</span>
+                <a href="setup.html" class="btn-ghost">See Setup →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-media">
+              <img src="assets/images/project-networking.jpg" alt="Network topology and fiber-optic lab visualization" />
+              <span class="card-status placeholder">In Progress</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Networking Lab Archive</h3>
+              <p class="card-desc">
+                Hands-on subnetting, VLANs, routing topologies, and packet-level troubleshooting notes — plus space for future lab writeups.
+              </p>
+              <div class="tag-list">
+                <span class="tag sage">Networking</span>
+                <span class="tag">Routing</span>
+                <span class="tag sakura">Lab Notes</span>
+              </div>
+              <div class="card-footer">
+                <span class="mono text-muted" style="font-size: 0.78rem;">Placeholder Slot</span>
+                <a href="projects.html" class="btn-ghost">Explore →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="mono text-muted" style="font-size: 0.84rem;">
+        <span class="text-sakura">桜</span> Ace · Built with curiosity, charcoal &amp; sage.
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="setup.html">Lab &amp; Setup</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

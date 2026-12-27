@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Ace Portfolio</title>
+  <meta name="description" content="Get in touch with Ace for collaborations, IT projects, or tech conversations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <canvas id="sakura-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">桜</span>
+        <span>ace<span class="text-sakura">.</span>dev</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="setup.html">Lab &amp; Setup</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="petal-toggle" class="petal-toggle" type="button" aria-pressed="true">
+          <span class="petal-dot" aria-hidden="true"></span>
+          <span class="petal-label">Petals: On</span>
+        </button>
+        <button class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Connect</span>
+        <h1>Let's talk tech, Linux, or builds.</h1>
+        <p class="section-subtitle">
+          Open to collaborating on student projects, sharing Linux configs, or learning something new together.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="reveal" style="display: flex; flex-direction: column; gap: 20px;">
+          <div class="pillar-card">
+            <span class="mono text-sakura" style="font-size: 0.78rem;">DIRECT EMAIL</span>
+            <h2 style="font-size: 1.35rem; margin: 8px 0;">ace.lozabe2@gmail.com</h2>
+            <p class="text-muted" style="font-size: 0.94rem; margin-bottom: 16px;">
+              Best way to reach me for project questions or collaborations.
+            </p>
+            <button id="copy-email-btn" class="btn btn-secondary" type="button" data-email="ace.lozabe2@gmail.com">
+              Copy Email Address
+            </button>
+          </div>
+
+          <div class="pillar-card">
+            <span class="mono text-sage" style="font-size: 0.78rem;">PROFILES</span>
+            <h2 style="font-size: 1.35rem; margin: 8px 0 14px;">Find me online</h2>
+            <div class="timeline-list">
+              <a href="https://github.com/ace04-dev" target="_blank" rel="noopener noreferrer" class="timeline-item" style="display: block;">
+                <div class="mono text-sage" style="font-size: 0.78rem;">GITHUB</div>
+                <div style="font-weight: 600;">github.com/ace04-dev</div>
+              </a>
+              <div class="timeline-item sakura">
+                <div class="mono text-sakura" style="font-size: 0.78rem;">LINKEDIN / DISCORD</div>
+                <div class="text-muted" style="font-size: 0.92rem;">Add your preferred handle here when ready</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card reveal">
+          <h2 style="font-size: 1.45rem; margin-bottom: 6px;">Send a quick message</h2>
+          <p class="text-muted" style="font-size: 0.92rem; margin-bottom: 22px;">
+            Static preview form — wire this up to Formspree or Web3Forms when deploying.
+          </p>
+
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input id="name" class="form-control" type="text" placeholder="Your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" class="form-control" type="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" class="form-control" placeholder="What are you building or curious about?" required></textarea>
+            </div>
+
+            <button class="btn btn-primary" type="submit" style="width: 100%;">Send Message</button>
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="mono text-muted" style="font-size: 0.84rem;">
+        <span class="text-sakura">桜</span> Ace · Built with curiosity, charcoal &amp; sage.
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="setup.html">Lab &amp; Setup</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

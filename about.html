@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Ace Portfolio</title>
+  <meta name="description" content="Biography, philosophy, and interests of Ace — IT student, Linux tinkerer, Flutter developer, and drummer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <canvas id="sakura-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">桜</span>
+        <span>ace<span class="text-sakura">.</span>dev</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="setup.html">Lab &amp; Setup</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="petal-toggle" class="petal-toggle" type="button" aria-pressed="true">
+          <span class="petal-dot" aria-hidden="true"></span>
+          <span class="petal-label">Petals: On</span>
+        </button>
+        <button class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Biography</span>
+        <h1>The person behind the terminal.</h1>
+        <p class="section-subtitle">
+          Not trying to pretend I know everything — just someone genuinely curious about how systems work, how they break, and how to build them better.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-grid">
+        <aside class="avatar-card reveal">
+          <img src="assets/images/avatar-ace.jpg" alt="Stylized portrait illustration of Ace in charcoal and sage tones" />
+          <div class="avatar-meta">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <h2 style="font-size: 1.35rem;">Ace</h2>
+              <span class="badge badge-sakura">IT Student</span>
+            </div>
+            <p class="text-muted" style="font-size: 0.92rem;">
+              Linux tinkerer, aspiring developer, and drummer. Learning in public, one experiment at a time.
+            </p>
+            <div class="tag-list">
+              <span class="tag sage">Void Linux</span>
+              <span class="tag sakura">Niri / Wayland</span>
+              <span class="tag">Flutter</span>
+              <span class="tag">Networking</span>
+            </div>
+          </div>
+        </aside>
+
+        <div class="bio-prose reveal">
+          <blockquote class="quote-box">
+            "I believe the best way to learn technology is to experiment with it, break things, understand why they broke, and build something better."
+          </blockquote>
+
+          <p>
+            I'm <strong>Ace</strong>, an aspiring IT professional and developer who genuinely enjoys understanding <em>how</em> things work, not just making them work. Whether I'm debugging a Linux config, tracing a networking lab, or exploring the lore behind a favorite game, I rarely settle for surface-level answers.
+          </p>
+
+          <p>
+            A lot of what I know comes from choosing the slightly harder path on purpose: experimenting with <strong>Void Linux</strong> and <strong>Niri</strong> on Wayland, building mobile interfaces with <strong>Flutter and Android</strong>, and working through networking laboratories where breaking a topology is half the lesson.
+          </p>
+
+          <p>
+            For my capstone project, <strong>BantayGawa</strong>, I explored how mobile applications, GPS, and databases can come together to solve real community-level operational problems. I care most about practical, hands-on solutions that make sense in the real world rather than just looking impressive on paper.
+          </p>
+
+          <p>
+            Outside of code and terminals, I'm into <strong>music and drumming</strong>, gaming, and desktop customization. To me, technology isn't just a cold collection of tools — it's a medium for creativity, experimentation, and self-expression. I'm still a work in progress, and that's the best part: every bug, restart, and rebuild teaches me how to adapt and create better things.
+          </p>
+
+          <h2 style="margin: 36px 0 18px; font-size: 1.6rem;">What I'm Exploring &amp; Learning</h2>
+
+          <div class="timeline-list">
+            <div class="timeline-item sakura">
+              <span class="mono text-sakura" style="font-size: 0.78rem;">MOBILE &amp; BACKEND</span>
+              <h3 style="margin: 4px 0 6px; font-size: 1.12rem;">Flutter, Android &amp; Community Systems</h3>
+              <p style="margin: 0; font-size: 0.94rem;">
+                Designing responsive mobile flows, integrating GPS location services, and connecting apps to reliable databases.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="mono text-sage" style="font-size: 0.78rem;">LINUX &amp; WAYLAND</span>
+              <h3 style="margin: 4px 0 6px; font-size: 1.12rem;">Void Linux, Niri &amp; Environment Craft</h3>
+              <p style="margin: 0; font-size: 0.94rem;">
+                Building a fast, keyboard-driven Wayland setup from scratch, managing dotfiles, and learning Unix fundamentals.
+              </p>
+            </div>
+
+            <div class="timeline-item sakura">
+              <span class="mono text-sakura" style="font-size: 0.78rem;">INFRASTRUCTURE</span>
+              <h3 style="margin: 4px 0 6px; font-size: 1.12rem;">Networking &amp; Troubleshooting</h3>
+              <p style="margin: 0; font-size: 0.94rem;">
+                Practicing subnetting, routing, VLANs, and packet inspection to build strong fundamentals beneath the application layer.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="mono text-muted" style="font-size: 0.84rem;">
+        <span class="text-sakura">桜</span> Ace · Built with curiosity, charcoal &amp; sage.
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="setup.html">Lab &amp; Setup</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
